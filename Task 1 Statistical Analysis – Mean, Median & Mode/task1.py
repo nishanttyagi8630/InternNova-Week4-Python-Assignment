@@ -2,7 +2,7 @@ import pandas as pd
 import numpy as np
 import statistics as stats
 
-df = pd.read_csv('sales_data.csv')
+df = pd.read_csv('Sales Data/sales_data.csv')
 prices = df['Unit_Price']
 
 mean_val = np.mean(prices)
