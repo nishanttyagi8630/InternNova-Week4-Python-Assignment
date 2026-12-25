@@ -2,7 +2,7 @@ import pandas as pd
 import seaborn as sns
 import matplotlib.pyplot as plt
 
-df = pd.read_csv('sales_data.csv')
+df = pd.read_csv('Sales Data/sales_data.csv')
 clean_df = df.dropna()
 
 # 1. Count Plot: Number of Orders per Category
