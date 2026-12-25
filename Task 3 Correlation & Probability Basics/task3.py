@@ -1,6 +1,6 @@
 import pandas as pd
 
-df = pd.read_csv('sales_data.csv')
+df = pd.read_csv('Sales Data/sales_data.csv')
 
 # Part 1: Correlation between Units_Sold and Discount
 clean_df = df.dropna(subset=['Units_Sold', 'Discount'])
