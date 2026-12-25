@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 # Agar 'charts' folder nahi hai toh apne aap bana dega
 os.makedirs('charts', exist_ok=True)
 
-df = pd.read_csv('sales_data.csv')
+df = pd.read_csv('Sales Data/sales_data.csv')
 clean_df = df.dropna()
 
 # 1. Line Chart: Monthly Total Sales Trend
