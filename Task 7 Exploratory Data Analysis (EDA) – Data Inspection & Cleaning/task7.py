@@ -1,6 +1,6 @@
 import pandas as pd
 
-df = pd.read_csv('sales_data.csv')
+df = pd.read_csv('Sales Data/sales_data.csv')
 
 print("=========================================")
 print("   BEFORE CLEANING - DATA INSPECTION     ")
