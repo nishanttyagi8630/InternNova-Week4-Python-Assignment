@@ -2,7 +2,7 @@ import pandas as pd
 import seaborn as sns
 import matplotlib.pyplot as plt
 
-df = pd.read_csv('cleaned_sales_data.csv')
+df = pd.read_csv('Sales Data/sales_data.csv')
 
 print("--- TASK 8: CORRELATION ANALYSIS ---")
 num_df = df[['Units_Sold', 'Unit_Price', 'Discount', 'Total_Sales']]
